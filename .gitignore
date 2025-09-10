@@ -1,0 +1,18 @@
+# Python
+__pycache__/     # compiled Python cache
+*.pyc           # compiled bytecode files
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/          # your local venv (includes pyvenv.cfg, CACHEDIR.TAG, etc.)
+
+# IDE settings
+.idea/          # PyCharm project files
+.vscode/        # VSCode project files
+
+# OS junk
+.DS_Store       # macOS system file
+
+# Results output (optional, ignore generated CSVs)
+results/        # your local CSV results (since you’ll use S3 later)
